@@ -26,11 +26,11 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:24px}[hi
 /* 客製化服務資訊：頁尾低調小字；列印時隱藏 */
 .custom-ad{margin:6px auto 0;padding:0 12px;max-width:60em;font-size:12px;line-height:1.6;color:inherit;text-align:center;overflow-wrap:anywhere}.custom-ad a{color:inherit;text-decoration:underline}@media print{.custom-ad{display:none!important}}
 </style>
+<link rel="stylesheet" href="css/skin.css">
 </head>
 <body>
 <main>
-  <h1>📄 PDF 轉圖片</h1>
-  <p class="lead">把 PDF 每一頁轉成 JPG 或 PNG。<b>全部在你的瀏覽器裡處理，檔案不會上傳到任何伺服器。</b></p>
+  <div class="hero"><div><h1>PDF 轉圖片</h1><p class="lead">把 PDF 每一頁轉成 JPG 或 PNG。<b>全部在你的瀏覽器裡處理，檔案不會上傳到任何伺服器。</b></p></div></div>
 
   <section class="card">
     <div class="drop" id="dropZone" tabindex="0" role="button" aria-label="選擇 PDF 檔">
@@ -39,6 +39,12 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:24px}[hi
     <input type="file" id="fileInput" accept=".pdf,application/pdf" multiple hidden>
     <div id="fileList"></div>
   </section>
+
+  <ol class="steps" id="steps">
+    <li><b>丟進來</b><span>可以一次選好幾個 PDF</span></li>
+    <li><b>挑格式和頁碼</b><span>JPG 小、PNG 清楚；只要第 3 頁也行</span></li>
+    <li><b>下載</b><span>一張一張拿，或整包 ZIP</span></li>
+  </ol>
 
   <section class="card" id="options" hidden>
     <div class="grid">
